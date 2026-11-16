@@ -6,4 +6,4 @@ For complete information about the Stewart Platform System, including the overal
 
 **Main Repository:** [Stewart-Platform-System](https://github.com/ackothalawala/Stewart-Platform-System)
 
-**Note:** This repository focuses specifically on the WPF application, while the main repository provides detailed information about the entire Stewart Platform System.
+**Note:** This repository focuses specifically on the Avalonia application, while the main repository provides detailed information about the entire Stewart Platform System.
